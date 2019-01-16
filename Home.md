@@ -1,3 +1,3 @@
 Welcome to the zlib-ng wiki!
 
-[Compile Options](compileoptions)
+[Compile Options](Compile-Options)
