@@ -10,7 +10,7 @@ This will require a force push to update a remote repo like github, but as long 
 In my opinion this makes keeping multiple branches in sync with a main branch so much easier.
 
 ### Git fixup
-This lets you add changes to any previous commit, not just the last one (for that, use --amend instead).
+This lets you add changes to any previous commit, not just the last one (for that, use `git commit --amend` instead).
 ```
 git add <your fixed files>
 git commit --fixup=OLDCOMMIT
