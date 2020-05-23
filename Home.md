@@ -7,7 +7,7 @@ In order to link both zlib and zlib-ng in the same executable:
 * Define ZLIB_CONST in zlib
 * Compile without ZLIB_COMPAT in zlib-ng
 
-### Zlib-ng and zlib Deflate Algorithm
+### Zlib-ng and zlib Deflate Algorithms
 
 |Level|Zlib-ng Algorithm|Zlib Algorithm|
 |-|-|-|
