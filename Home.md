@@ -18,3 +18,24 @@ In order to link both zlib and zlib-ng in the same executable:
 |7-9|Zlib deflate slow|Zlib deflate slow|
 
 [Compile Options](Compile-Options)
+
+### Building zlib-ng on Apple silicon
+
+Source: git clone https://github.com/zlib-ng/zlib-ng.git
+
+ Export following environment variables before building on Apple silicon based Macs
+
+ export ARCH_FLAGS="-arch arm64"
+ export SDK_NAME=macosx
+ export SDK_PATH=$(xcrun --show-sdk-path --sdk $SDK_NAME)
+ export CFLAGS="$ARCH_FLAGS -isysroot $SDK_PATH -I$SDK_PATH/usr/include"
+ export CXXFLAGS=$CFLAGS
+ export LDFLAGS="$ARCH_FLAGS"
+ export CC="$(xcrun -sdk $SDK_PATH --find clang) $CFLAGS"
+ export CXX="$(xcrun -sdk $SDK_PATH --find clang++) $CXXFLAGS"
+ export LD="$(xcrun -sdk $SDK_PATH --find ld) $LDFLAGS"
+
+ $ ./configure
+ $ make
+ $ make test
+ $ make install
