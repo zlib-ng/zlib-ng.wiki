@@ -21,8 +21,6 @@ In order to link both zlib and zlib-ng in the same executable:
 
 ### Building zlib-ng on Apple silicon
 
-Source: git clone https://github.com/zlib-ng/zlib-ng.git
-
 Export following environment variables before building on Apple silicon based Macs
 
     export ARCH_FLAGS="-arch arm64"
