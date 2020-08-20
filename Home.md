@@ -37,3 +37,8 @@ Export following environment variables before building on Apple silicon based Ma
     $ make
     $ make test
     $ make install
+
+### Zlib resources
+
+* [Understanding zlib](https://www.euccas.me/zlib/)
+* [Zlib technical details](https://www.zlib.net/zlib_tech.html)
