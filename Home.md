@@ -1,13 +1,13 @@
 Welcome to the zlib-ng wiki!
 
-### Dual-Linking zlib and zlib-ng
+### Dual-Linking
 
 In order to link both zlib and zlib-ng in the same executable:
 
 * Define ZLIB_CONST in zlib
 * Compile without ZLIB_COMPAT in zlib-ng
 
-### Zlib-ng and zlib Deflate Algorithms
+### Deflate Algorithm Comparison
 
 |Level|Zlib-ng Algorithm|Zlib Algorithm|
 |-|-|-|
@@ -19,7 +19,7 @@ In order to link both zlib and zlib-ng in the same executable:
 
 [Compile Options](Compile-Options)
 
-### Building zlib-ng on Apple silicon
+### Building on Apple Silicon
 
 Export following environment variables before building on Apple silicon based Macs
 
@@ -38,7 +38,8 @@ Export following environment variables before building on Apple silicon based Ma
     $ make test
     $ make install
 
-### Zlib resources
+### Additional Resources
 
 * [Understanding zlib](https://www.euccas.me/zlib/)
 * [Zlib technical details](https://www.zlib.net/zlib_tech.html)
+* [High Performance ZLIB Compression on Intel® Architecture Processors](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/zlib-compression-whitepaper-copy.pdf)
