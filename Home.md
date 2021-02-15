@@ -38,6 +38,31 @@ Export following environment variables before building on Apple silicon based Ma
     $ make test
     $ make install
 
+### Recommended Build Minimums
+
+Below is a list of recommended build environment minimums necessary to build zlib-ng. It is possible to build zlib-ng outside of these minimums, however support for doing so is limited.
+
+Build system versions:
+
+* CMake 3.5.1
+* Configure script (bash/gmake)
+* NMake
+
+Compiler versions:
+
+* Clang 6.0
+* GCC 5.5
+* MSVC 12.0
+
+Compiler must support the C99 standard.
+
+Platform versions:
+
+* Android 18
+* macOS 10.9
+* Ubuntu 12.04
+* Windows 7
+
 ### Additional Resources
 
 * [Understanding zlib](https://www.euccas.me/zlib/)
