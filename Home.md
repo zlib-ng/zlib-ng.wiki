@@ -17,7 +17,7 @@ In order to link both zlib and zlib-ng in the same executable:
 |4-6|Intel deflate medium|Zlib deflate slow|
 |7-9|Zlib deflate slow|Zlib deflate slow|
 
-[Compile Options](Compile-Options)
+[Compile options](Compile-options)
 
 ### Building on Apple Silicon
 
