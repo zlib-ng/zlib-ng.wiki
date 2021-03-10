@@ -31,7 +31,7 @@ The following problem may occur when building shared libraries using CMake due t
 /usr/bin/ld: final link failed: Bad value
 ```
 
-It is recommended to use a different linker such as `lld` or `gold`. 
+The suggested workaround is to another linker such as `lld` or `gold`. 
 
 ```
 export LDSHARED=lld
