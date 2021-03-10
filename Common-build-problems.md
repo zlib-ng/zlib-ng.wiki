@@ -19,7 +19,6 @@ Both *zlib* and *zlib-ng* produce a configuration file called `zconf.h` in the b
 If integrating zlib-ng with CMake using [add_subdirectory](https://cmake.org/cmake/help/v3.20/command/add_subdirectory.html), the second parameter `binary_dir` can be explicitly stated and then added as an include directory:
 
 ```
-# ... define ZLIB_SOURCE_DIR and ZLIB_BINARY_DIR ...
 add_subdirectory(${ZLIB_SOURCE_DIR} ${ZLIB_BINARY_DIR})
 include_directory($(ZLIB_BINARY_DIR})
 ```
