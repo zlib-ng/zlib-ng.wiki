@@ -1,6 +1,6 @@
 This is a running list of common build problems that have been encountered with zlib-ng and how to resolve them.
 
-### Unknown Type Name `Z_EXTERN` 
+## Unknown Type Name `Z_EXTERN` 
 
 The following problem may occur when trying to integrate with zlib-ng and is due to `zconf.h` not being found. 
 
@@ -23,7 +23,7 @@ add_subdirectory(${ZLIB_SOURCE_DIR} ${ZLIB_BINARY_DIR})
 include_directory($(ZLIB_BINARY_DIR})
 ```
 
-### Relocation Error in `compress2`
+## Relocation Error in `compress2`
 
 The following problem may occur when building shared libraries using CMake due to zlib-ng's use of the `-fno-semantic-interposition` compiler flag. 
 ```
