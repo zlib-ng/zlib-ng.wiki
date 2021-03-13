@@ -33,8 +33,17 @@ Platform versions:
 * Ubuntu 12.04
 * Windows 7
 
+### RFCs
+
+* [RFC1950](https://tools.ietf.org/html/rfc1950) - ZLIB compressed data format
+* [RFC1951](https://tools.ietf.org/html/rfc1951) - DEFLATE compressed data format
+* [RFC1952](https://tools.ietf.org/html/rfc1952) - GZIP file format
+
+These resources can also be found in the _doc_ folder in the git repository.
+
 ### Additional Resources
 
 * [Understanding zlib](https://www.euccas.me/zlib/)
 * [Zlib technical details](https://www.zlib.net/zlib_tech.html)
+* [Zlib Wikipedia](https://en.wikipedia.org/wiki/Zlib)
 * [High Performance ZLIB Compression on Intel® Architecture Processors](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/zlib-compression-whitepaper-copy.pdf)
