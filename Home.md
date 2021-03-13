@@ -1,10 +1,12 @@
 Welcome to the zlib-ng wiki!
 
-[Build tips](Build-tips)
+### Table of Contents
 
-[Compile options](Compile-options)
-
-[Deflate config comparison](Deflate-config-comparison)
+* [Build tips](Build-tips)
+* [Common build problems](Common-build-problems)
+* [Compile options](Compile-options)
+* [Deflate config comparison](Deflate-config-comparison)
+* [Git workflow tips](Git-workflow-tips)
 
 ### Recommended Build Minimums
 
