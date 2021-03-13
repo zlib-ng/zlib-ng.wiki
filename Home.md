@@ -33,7 +33,7 @@ Platform versions:
 * Ubuntu 12.04
 * Windows 7
 
-### RFCs
+### Technical Specification Documents
 
 * [RFC1950](https://tools.ietf.org/html/rfc1950) - ZLIB compressed data format
 * [RFC1951](https://tools.ietf.org/html/rfc1951) - DEFLATE compressed data format
