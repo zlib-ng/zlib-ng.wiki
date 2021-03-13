@@ -11,7 +11,7 @@ In order to link both zlib and zlib-ng in the same executable:
 
 [Compile options](Compile-options)
 
-### Building on Apple Silicon
+### Building with Configure on Apple Silicon
 
 Export following environment variables before building on Apple silicon based Macs
 
