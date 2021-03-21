@@ -1,14 +1,19 @@
 ## Benchmarks
-11 Jan 2021 - Amazon [Improving zlib cloudflare and comparing performance with other zlib forks](https://aws.amazon.com/blogs/opensource/improving-zlib-cloudflare-and-comparing-performance-with-other-zlib-forks/)
+11 Jan 2021 - Amazon - [Improving zlib cloudflare and comparing performance with other zlib forks](https://aws.amazon.com/blogs/opensource/improving-zlib-cloudflare-and-comparing-performance-with-other-zlib-forks/)
  <sub><br> * Focuses on zlib-cloudflare and zlib-madler only.</sub>
- <sub><br> * Includes zlib-ng in benchmarks, where zlib-ng beats everyone in most of shown compression speed tests.</sub>
+ <sub><br> * Includes zlib-ng in benchmarks, where zlib-ng beats everyone in most of shown compression speed tests.</sub><BR><BR>
+18 Sep 2015 - Squash Benchmark - https://quixdb.github.io/squash-benchmark/
+ <sub><br> * Benchmarks of a very old zlib-ng, ignored our advice, so runs with all optimizations disabled, resulting in speeds nearly equal to zlib.</sub>
 
 ## Detailed articles / papers
 - None yet
 
 ## Short articles
-16 Mar 2021 - Phoronix [Zlib-ng 2.0 Released As More Performant + Modern Zlib Fork](https://www.phoronix.com/scan.php?page=news_item&px=zlib-ng-2.0)
+16 Mar 2021 - Phoronix - [Zlib-ng 2.0 Released As More Performant + Modern Zlib Fork](https://www.phoronix.com/scan.php?page=news_item&px=zlib-ng-2.0)
  <sub><br> * Very short article announcing zlib-ng 2.0.0 release.</sub>
 
 ## Forum posts
-05 Jun 2015 - Hacker News [Zlib-ng: a performance-oriented fork of zlib](https://news.ycombinator.com/item?id=9664655)
+17 Mar 2021 - OpenNET - [First stable release of zlib-ng, a high-performance fork of zlib](http://opennet.ru/opennews/art.shtml?num=54775)<BR>
+05 Jun 2015 - OpenNET - [The zlib-ng project develops a high-performance fork of zlib](https://www.opennet.ru/opennews/art.shtml?num=42374)<BR>
+05 Jun 2015 - Hacker News - [Zlib-ng: a performance-oriented fork of zlib](https://news.ycombinator.com/item?id=9664655)<BR>
+
