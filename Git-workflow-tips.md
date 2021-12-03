@@ -1,4 +1,4 @@
-### Git rebase  (Pull in latest changes from 'develop' to your branch)
+## Git rebase  (Pull in latest changes from 'develop' to your branch)
 If you have already pulled the latest 'develop' changes (into your local 'develop' that is), then you can do a simple:<br>
 `git rebase develop branchXY`<br>
 What this does:
@@ -9,7 +9,7 @@ What this does:
 This will require a force push to update a remote repo like github, but as long as it is a PR, nobody should really care much about the commit log when doing a rebase anyway.<br>
 In my opinion this makes keeping multiple branches in sync with a main branch so much easier.
 
-### Git fixup  (Change a previous commit)
+## Git fixup  (Change a previous commit)
 This lets you add changes to any previous commit, not just the last one (for that, use `git commit --amend` instead).
 ```
 git add <your fixed files>
