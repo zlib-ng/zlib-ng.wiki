@@ -7,6 +7,7 @@ Welcome to the zlib-ng wiki!
 * [Compile options](Compile-options)
 * [Deflate config comparison](Deflate-config-comparison)
 * [Git workflow tips](Git-workflow-tips)
+* [In the media](In-the-media)
 
 ### Recommended Build Minimums
 
