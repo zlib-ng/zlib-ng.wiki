@@ -1,5 +1,18 @@
 This is a running list of common build problems that have been encountered with zlib-ng and how to resolve them.
 
+## Using zlib project with third-party projects in CMake
+
+First add zlib-ng using `add_subdirectory` then set the `ZLIB_ROOT` and `ZLIB_LIBRARY` variables to help `find_package` in libpng locate the correct paths to zlib-ng.
+
+```
+add_subdirectory(zlib-ng ${CMAKE_CURRENT_BINARY_DIR} EXCLUDE_FROM_ALL)
+
+set(ZLIB_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/zlib-ng CACHE PATH "Root path to local zlib")
+set(ZLIB_LIBRARY $<TARGET_FILE:zlibstatic> CACHE STRING "Link local zlib library")
+
+add_subdirectory(libpng)
+```
+
 ## Unknown Type Name `Z_EXTERN` 
 
 The following problem may occur when trying to integrate with zlib-ng and is due to `zconf.h` not being found. 
