@@ -6,7 +6,7 @@ First add zlib-ng using `add_subdirectory` then set the `ZLIB_ROOT` and `ZLIB_LI
 
 ```
 add_subdirectory(zlib-ng ${CMAKE_CURRENT_BINARY_DIR} EXCLUDE_FROM_ALL)
-include_directory(${CMAKE_CURRENT_BINARY_DIR})
+include_directories(${CMAKE_CURRENT_BINARY_DIR})
 
 set(ZLIB_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/zlib-ng CACHE PATH "Root path to local zlib")
 set(ZLIB_LIBRARY $<TARGET_FILE:zlibstatic> CACHE STRING "Link local zlib library")
@@ -34,7 +34,7 @@ If integrating zlib-ng with CMake using [add_subdirectory](https://cmake.org/cma
 
 ```
 add_subdirectory(${ZLIB_SOURCE_DIR} ${ZLIB_BINARY_DIR})
-include_directory($(ZLIB_BINARY_DIR})
+include_directories($(ZLIB_BINARY_DIR})
 ```
 
 ## Relocation Error in `compress2`
