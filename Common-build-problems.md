@@ -2,15 +2,19 @@ This is a running list of common build problems that have been encountered with 
 
 ## Using zlib-ng with third-party projects in CMake
 
-First add zlib-ng using `add_subdirectory` then set the `ZLIB_ROOT` and `ZLIB_LIBRARY` variables to help `find_package` in libpng locate the correct paths to zlib-ng.
+First add zlib-ng using `add_subdirectory` then set the `ZLIB_INCLUDE_DIR` and `ZLIB_LIBRARY` variables to help `find_package` locate the correct paths to zlib-ng.
 
-```
-add_subdirectory(zlib-ng ${CMAKE_CURRENT_BINARY_DIR} EXCLUDE_FROM_ALL)
-include_directories(${CMAKE_CURRENT_BINARY_DIR})
+```cmake
+add_subdirectory(zlib-ng zlib-ng EXCLUDE_FROM_ALL)
 
-set(ZLIB_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/zlib-ng CACHE PATH "Root path to local zlib")
-set(ZLIB_LIBRARY $<TARGET_FILE:zlibstatic> CACHE STRING "Link local zlib library")
+# Set ZLIB variables for find_package used by other projects
+set(ZLIB_INCLUDE_DIR ${CMAKE_BINARY_DIR}/zlib-ng CACHE STRING "Path to zlib include directory")
+set(ZLIB_LIBRARY ZLIB::ZLIB CACHE STRING "Path to zlib library")
 
+# Setup zlib alias project so FindZLIB doesn't recreate it
+add_library(ZLIB::ZLIB ALIAS zlib)
+
+# Add third-party CMake project
 add_subdirectory(libpng)
 ```
 
@@ -18,7 +22,7 @@ add_subdirectory(libpng)
 
 The following problem may occur when trying to integrate with zlib-ng and is due to `zconf.h` not being found. 
 
-```
+```c
 zlib.h:218:1: error: unknown type name 'Z_EXTERN'
 Z_EXTERN const char * Z_EXPORT zlibVersion(void);
 ^
@@ -32,7 +36,7 @@ Both *zlib* and *zlib-ng* produce a configuration file called `zconf.h` in the b
 
 If integrating zlib-ng with CMake using [add_subdirectory](https://cmake.org/cmake/help/v3.20/command/add_subdirectory.html), the second parameter `binary_dir` can be explicitly stated and then added as an include directory:
 
-```
+```cmake
 add_subdirectory(${ZLIB_SOURCE_DIR} ${ZLIB_BINARY_DIR})
 include_directories($(ZLIB_BINARY_DIR})
 ```
@@ -40,14 +44,14 @@ include_directories($(ZLIB_BINARY_DIR})
 ## Relocation Error in `compress2`
 
 The following problem may occur when building shared libraries using CMake due to zlib-ng's use of the `-fno-semantic-interposition` compiler flag. 
-```
+```bash
 /usr/bin/ld: compress.c.o: relocation R_X86_64_PC32 against symbol `compress2' can not be used when making a shared object; recompile with -fPIC
 /usr/bin/ld: final link failed: Bad value
 ```
 
 The suggested workaround is to another linker such as `lld` or `gold`. 
 
-```
+```bash
 export LDSHARED=lld
 ```
 
