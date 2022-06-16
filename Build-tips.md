@@ -2,13 +2,13 @@
 
 In order to link both zlib and zlib-ng in the same executable:
 
-* Define ZLIB_CONST in zlib
-* Compile without ZLIB_COMPAT in zlib-ng
-
+* Define `ZLIB_CONST` in zlib
+* Compile without `ZLIB_COMPAT` in zlib-ng
 
 ### Building with Configure on Apple Silicon
 
-Export following environment variables before building on Apple silicon based Macs
+Export following environment variables before building on Apple silicon-based Macs:
+
 ```bash
 export ARCH_FLAGS="-arch arm64"
 export SDK_NAME=macosx
