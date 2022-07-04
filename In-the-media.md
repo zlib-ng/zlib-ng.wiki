@@ -2,7 +2,11 @@
 11 Jan 2021 - Amazon - [Improving zlib cloudflare and comparing performance with other zlib forks](https://aws.amazon.com/blogs/opensource/improving-zlib-cloudflare-and-comparing-performance-with-other-zlib-forks/)
  <sub><br> * Focuses on zlib-cloudflare and zlib-madler only.</sub>
  <sub><br> * Includes zlib-ng in benchmarks, where zlib-ng beats everyone in most of shown compression speed tests.</sub><BR><BR>
-18 Sep 2015 - Squash Benchmark - https://quixdb.github.io/squash-benchmark/
+
+27 May 2016 - Cbloom Rants - [PS4 Battle : MiniZ vs Zlib-NG vs ZStd vs Brotli vs Oodle](http://cbloomrants.blogspot.com/2016/05/ps4-battle-miniz-vs-zlib-ng-vs-zstd-vs.html)
+  <sub><br> * Only known benchmark against zstd.</sub><BR><BR>
+
+18 Sep 2015 - Squash Compression Benchmark - https://quixdb.github.io/squash-benchmark/
  <sub><br> * Benchmarks of a very old zlib-ng, ignored our advice, so runs with all optimizations disabled, resulting in speeds nearly equal to zlib.</sub>
 
 ## Detailed articles / papers
