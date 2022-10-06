@@ -45,6 +45,8 @@ These resources can also be found in the _doc_ folder in the git repository.
 ### Additional Resources
 
 * [Understanding zlib](https://www.euccas.me/zlib/)
+* [Zip Files: History, Explanation and Implementation](https://www.hanshq.net/zip.html)
+* [Shrink, Reduce, and Implode: The Legacy Zip Compression Methods](https://www.hanshq.net/zip2.html)
 * [Zlib technical details](https://www.zlib.net/zlib_tech.html)
 * [Zlib Wikipedia](https://en.wikipedia.org/wiki/Zlib)
 * [High Performance ZLIB Compression on Intel® Architecture Processors](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/zlib-compression-whitepaper-copy.pdf)
