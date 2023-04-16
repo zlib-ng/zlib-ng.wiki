@@ -9,32 +9,44 @@ Welcome to the zlib-ng wiki!
 * [Git workflow tips](Git-workflow-tips)
 * [In the media](In-the-media)
 
-### Recommended Build Minimums
+## Zlib supported buildsystems
+|                         | Zlib-ng 2.0.x  | Zlib-ng 2.1.x  |
+|-------------------------|----------------|----------------|
+| C-Standard              | C99            | C11            |
+| CMake                   | 3.5.1          | 3.14.0         |
+| GCC                     | 5.5.0          | 8.3            |
+| Clang                   | 6.0            | 9.0            |
+| MSVC                    | 2013           | 2019           |
+| Configure (bash/gmake)) | Full           | Reduced*       |
+| NMake                   | Full           | Community**     |
 
-Below is a list of recommended build environment minimums necessary to build zlib-ng. It is possible to build zlib-ng outside of these minimums, however support for doing so is limited.
+<sub>These are the minimum versions we plan to support throughout the version series</sub>
 
-Build system versions:
+- **Older versions** are not actively supported or tested.
+  <br>It is possible to build zlib-ng outside of these minimums, however support for doing so is limited, and  is not guaranteed to work later in the version series.
+  <br>Community patches are accepted.
 
-* CMake 3.5.1
-* Configure script (bash/gmake)
-* NMake
+- **Other compilers** are not actively supported or tested.
+  <br>Community patches are accepted.
 
-Compiler versions:
+- \* **Configure** is still supported in 2.1.x, but at a reduced feature level compared to CMake.
+  <br>Configure only has basic tests.
+    
+- \** **NMake** buildsystems are no longer actively supported and tested.
+  <br>Community patches are accepted.
 
-* Clang 6.0
-* GCC 5.5
-* MSVC 12.0
+### Supported platforms
+|                 | Zlib-ng 2.0.x  | Zlib-ng 2.1.x  |
+|-----------------|----------------|----------------|
+| Android         | 18             |                |
+| MacOS           | 10.9           |                |
+| RedHat EL       | 7.0            | 8.4            |
+| Ubuntu          | 12.04          |                |
+| Windows         | 7              |                |
 
-Compiler must support the C99 standard.
+<sub>These are not all actively tested, and are meant like a guideline</sub>
 
-Platform versions:
-
-* Android 18
-* macOS 10.9
-* Ubuntu 12.04
-* Windows 7
-
-### Technical Specification Documents
+## Technical Specification Documents
 
 * [RFC1950](https://tools.ietf.org/html/rfc1950) - ZLIB compressed data format
 * [RFC1951](https://tools.ietf.org/html/rfc1951) - DEFLATE compressed data format
