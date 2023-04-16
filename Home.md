@@ -38,11 +38,11 @@ Welcome to the zlib-ng wiki!
 ### Supported platforms
 |                 | Zlib-ng 2.0.x  | Zlib-ng 2.1.x  |
 |-----------------|----------------|----------------|
-| Android         | 18             |                |
-| MacOS           | 10.9           |                |
+| Android         | 18             | 19             |
+| MacOS           | 10.9           | 10.13          |
 | RedHat EL       | 7.0            | 8.4            |
-| Ubuntu          | 12.04          |                |
-| Windows         | 7              |                |
+| Ubuntu          | 12.04          | 16.4           |
+| Windows         | 7              | 7              |
 
 <sub>These are not all actively tested, and are meant like a guideline</sub>
 
