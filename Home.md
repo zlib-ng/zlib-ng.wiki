@@ -41,7 +41,7 @@ Welcome to the zlib-ng wiki!
 | Android         | 18             | 19             |
 | MacOS           | 10.9           | 10.13          |
 | RedHat EL       | 7.0            | 8.4            |
-| Ubuntu          | 12.04          | 16.4           |
+| Ubuntu          | 12.04          | 16.04          |
 | Windows         | 7              | 7              |
 
 <sub>These are not all actively tested, and are meant like a guideline</sub>
