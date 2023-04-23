@@ -1,5 +1,3 @@
-Welcome to the zlib-ng wiki!
-
 ### Table of Contents
 
 * [Build tips](Build-tips)
