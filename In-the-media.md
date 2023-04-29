@@ -1,20 +1,21 @@
 ## Benchmarks
 11 Jan 2021 - Amazon - [Improving zlib cloudflare and comparing performance with other zlib forks](https://aws.amazon.com/blogs/opensource/improving-zlib-cloudflare-and-comparing-performance-with-other-zlib-forks/)
- <sub><br> * Focuses on zlib-cloudflare and zlib-madler only.</sub>
- <sub><br> * Includes zlib-ng in benchmarks, where zlib-ng beats everyone in most of shown compression speed tests.</sub><BR><BR>
+ <sup><br> * Focuses on zlib-cloudflare and zlib-madler only.</sup>
+ <sup><br> * Includes zlib-ng in benchmarks, where zlib-ng beats everyone in most of shown compression speed tests.</sup><BR><BR>
 
 27 May 2016 - Cbloom Rants - [PS4 Battle : MiniZ vs Zlib-NG vs ZStd vs Brotli vs Oodle](http://cbloomrants.blogspot.com/2016/05/ps4-battle-miniz-vs-zlib-ng-vs-zstd-vs.html)
-  <sub><br> * Only known benchmark against zstd.</sub><BR><BR>
+  <sup><br> * Only known benchmark against zstd.</sup><BR><BR>
 
 18 Sep 2015 - Squash Compression Benchmark - https://quixdb.github.io/squash-benchmark/
- <sub><br> * Benchmarks of a very old zlib-ng, ignored our advice, so runs with all optimizations disabled, resulting in speeds nearly equal to zlib.</sub>
+ <sup><br> * Benchmarks of a very old zlib-ng, ignored our advice, so runs with all optimizations disabled, resulting in speeds nearly equal to zlib.</sup>
 
 ## Detailed articles / papers
 - None yet
 
 ## Short articles
-16 Mar 2021 - Phoronix - [Zlib-ng 2.0 Released As More Performant + Modern Zlib Fork](https://www.phoronix.com/scan.php?page=news_item&px=zlib-ng-2.0)
- <sub><br> * Very short article announcing zlib-ng 2.0.0 release.</sub>
+16 Mar 2021 - Phoronix - [Zlib-ng 2.0 Released As More Performant + Modern Zlib Fork](https://www.phoronix.com/scan.php?page=news_item&px=zlib-ng-2.0)<BR>
+<sup> * Very short article announcing zlib-ng 2.0.0 release.</sup><BR>
+28 Apr 2023 - Phoronix - [Zlib "Next Generation" Preparing Massive Decompression Speed-Up](https://www.phoronix.com/news/Zlib-ng-2.1-Beta)
 
 ## Forum posts
 17 Mar 2021 - OpenNET - [First stable release of zlib-ng, a high-performance fork of zlib](http://opennet.ru/opennews/art.shtml?num=54775)<BR>
