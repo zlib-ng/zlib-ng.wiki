@@ -1,11 +1,11 @@
-### Dual-Linking Zlib-ng and Zlib
+## Dual-Linking Zlib-ng and Zlib
 
 In order to link both zlib and zlib-ng in the same executable:
 
 * Define `ZLIB_CONST` in zlib
 * Compile without `ZLIB_COMPAT` in zlib-ng
 
-### Building with Configure on Apple Silicon
+## Building with Configure on Apple Silicon
 
 Export following environment variables before building on Apple silicon-based Macs:
 
