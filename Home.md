@@ -1,12 +1,3 @@
-### Table of Contents
-
-* [Build tips](Build-tips)
-* [Common build problems](Common-build-problems)
-* [Compile options](Compile-options)
-* [Deflate config comparison](Deflate-config-comparison)
-* [Git workflow tips](Git-workflow-tips)
-* [In the media](In-the-media)
-
 ## Zlib supported buildsystems
 |                         | Zlib-ng 2.0.x  | Zlib-ng 2.1.x  |
 |-------------------------|----------------|----------------|
