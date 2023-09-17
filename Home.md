@@ -35,6 +35,19 @@
 
 <sub>These are not all actively tested, and are meant like a guideline</sub>
 
+## Versioning
+
+Several macros can be used to detect the version of zlib-ng at compile time. They can be found in zlib-ng.h or zlib.h (depending on whether or not you are compiling for zlib compatibility).
+
+|Macro|Description|
+|:-|:-|
+|ZLIBNG_VERNUM|Full 32-bit version of zlib-ng in the format `MMNNRRMS: major minor revision status modified`. Prior to 2.1.x it was a 16-bit value `0x2060` in the format `MNRS`.
+|ZLIBNG_VER_MAJOR|Major version|
+|ZLIBNG_VER_MINOR|Minor version|
+|ZLIBNG_VER_REVISION|Revision|
+|ZLIBNG_VER_STATUS|0=devel, 1-E=beta, F=Release|
+|ZLIBNG_VER_MODIFIED|non-zero if modified externally from zlib-ng|
+
 ## Technical Specification Documents
 
 * [RFC1950](https://tools.ietf.org/html/rfc1950) - ZLIB compressed data format
