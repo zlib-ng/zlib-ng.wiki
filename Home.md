@@ -45,7 +45,8 @@ Several macros can be used to detect the version of zlib-ng at compile time. The
 |ZLIBNG_VER_MAJOR|Major version|
 |ZLIBNG_VER_MINOR|Minor version|
 |ZLIBNG_VER_REVISION|Revision|
-|ZLIBNG_VER_STATUS|0=devel, 1-E=beta, F=Release|
+|ZLIBNG_VER_STATUS| (DEPRECATED) 0=devel, 1-E=beta, F=Release|
+|ZLIBNG_VER_STATUSH|0x0=devel, 0x1-0xE=beta, 0xF=Release|
 |ZLIBNG_VER_MODIFIED|non-zero if modified externally from zlib-ng|
 
 ## Technical Specification Documents
