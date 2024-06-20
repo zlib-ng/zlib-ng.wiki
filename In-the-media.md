@@ -15,7 +15,8 @@
 ## Short articles
 16 Mar 2021 - Phoronix - [Zlib-ng 2.0 Released As More Performant + Modern Zlib Fork](https://www.phoronix.com/scan.php?page=news_item&px=zlib-ng-2.0)<BR>
 28 Apr 2023 - Phoronix - [Zlib "Next Generation" Preparing Massive Decompression Speed-Up](https://www.phoronix.com/news/Zlib-ng-2.1-Beta)<BR>
-22 Oct 2023 - Phoronix - [Zlib-ng 2.1.4 Brings LoongArch Port, New RISC-V & ARM Optimizations](https://www.phoronix.com/news/zlib-ng-2.1.4)
+22 Oct 2023 - Phoronix - [Zlib-ng 2.1.4 Brings LoongArch Port, New RISC-V & ARM Optimizations](https://www.phoronix.com/news/zlib-ng-2.1.4)<BR>
+19 Jun 2024 - Phoronix - [Zlib-ng 2.2 Speeds Up Compression By ~12% On x86_64 CPUs](https://www.phoronix.com/news/zlib-2.2-RC1)
 
 ## Forum posts
 17 Mar 2021 - OpenNET - [First stable release of zlib-ng, a high-performance fork of zlib](http://opennet.ru/opennews/art.shtml?num=54775)<BR>
