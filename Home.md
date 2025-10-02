@@ -1,13 +1,13 @@
 ## Zlib supported buildsystems
-|                         | Zlib-ng 2.0.x  | Zlib-ng 2.1.x  |
-|-------------------------|----------------|----------------|
-| C-Standard              | C99            | C11            |
-| CMake                   | 3.5.1          | 3.14.0         |
-| GCC                     | 5.5.0          | 8.3            |
-| Clang                   | 6.0            | 9.0            |
-| MSVC                    | 2013           | 2019           |
-| Configure (bash/gmake)) | Full           | Reduced*       |
-| NMake                   | Full           | Community**     |
+|                         | Zlib-ng 2.0.x  | Zlib-ng 2.1.x/2.2.x | Zlib-ng 2.3.x  |
+|-------------------------|----------------|---------------------|----------------|
+| C-Standard              | C99            | C11                 | C11            |
+| CMake                   | 3.5.1          | 3.14.0              | TBD            |
+| GCC                     | 5.5.0          | 8.3                 | TBD            |
+| Clang                   | 6.0            | 9.0                 | TBD            |
+| MSVC                    | 2013           | 2019                | TBD            |
+| Configure (bash/gmake)) | Full           | Reduced*            | Reduced*       |
+| NMake                   | Full           | Community**         | Via Cmake      |
 
 <sub>These are the minimum versions we plan to support throughout the version series</sub>
 
@@ -22,16 +22,15 @@
   <br>Configure only has basic tests.
     
 - \** **NMake** buildsystems are no longer actively supported and tested.
-  <br>Community patches are accepted.
 
 ### Supported platforms
-|                 | Zlib-ng 2.0.x  | Zlib-ng 2.1.x  |
-|-----------------|----------------|----------------|
-| Android         | 18             | 19             |
-| MacOS           | 10.9           | 10.13          |
-| RedHat EL       | 7.0            | 8.4            |
-| Ubuntu          | 12.04          | 16.04          |
-| Windows         | 7              | 7              |
+|                 | Zlib-ng 2.0.x  | Zlib-ng 2.1.x/2.2.x | Zlib-ng 2.3.x  |
+|-----------------|----------------|---------------------|----------------|
+| Android         | 18             | 19                  | TBD            |
+| MacOS           | 10.9           | 10.13               | TBD            | 
+| RedHat EL       | 7.0            | 8.4                 | TBD            |
+| Ubuntu          | 12.04          | 16.04               | TBD            |
+| Windows         | 7              | 7                   | TBD            |
 
 <sub>These are not all actively tested, and are meant like a guideline</sub>
 
