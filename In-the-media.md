@@ -1,4 +1,13 @@
 ## Benchmarks
+3 Jun 2025 - Red Hat - https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/considerations_in_adopting_rhel_10/compilers-and-development-tools
+```
+The zlib-ng library provides substantial performance improvements and, therefore, RHEL 10 replaces the traditional zlib implementation with zlib-ng.
+
+Result of benchmarks with zlib-ng 2.2.3 :
+Decompression is 378% faster than with zlib.
+Compression is 423% faster than with zlib.
+```
+
 11 Jan 2021 - Amazon - [Improving zlib cloudflare and comparing performance with other zlib forks](https://aws.amazon.com/blogs/opensource/improving-zlib-cloudflare-and-comparing-performance-with-other-zlib-forks/)
  <sup><br> * Focuses on zlib-cloudflare and zlib-madler only.</sup>
  <sup><br> * Includes zlib-ng in benchmarks, where zlib-ng beats everyone in most of shown compression speed tests.</sup><BR><BR>
