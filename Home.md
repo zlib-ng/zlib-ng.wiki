@@ -40,7 +40,7 @@ Several macros can be used to detect the version of zlib-ng at compile time. The
 
 |Macro|Description|
 |:-|:-|
-|ZLIBNG_VERNUM|Full 32-bit version of zlib-ng in the format `MMNNRRMS: major minor revision status modified`. Prior to 2.1.x it was a 16-bit value `0x2060` in the format `MNRS`.
+|ZLIBNG_VERNUM|Full 32-bit version of zlib-ng in the format `MMNNRRSM: major minor revision status modified`. Prior to 2.1.x it was a 16-bit value `0x2060` in the format `MNRS`.
 |ZLIBNG_VER_MAJOR|Major version|
 |ZLIBNG_VER_MINOR|Minor version|
 |ZLIBNG_VER_REVISION|Revision|
