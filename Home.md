@@ -1,18 +1,23 @@
-## Zlib supported buildsystems
+**Note:**
+In an effort to limit the scope of compilers and platforms we must maintain support for, we recommend certain
+minimum versions. These are not the minimum versions that will work, we do attempt to support older versions as
+well, however our ability to actively support older versions is limited.
+
+## Zlib officially supported buildsystems
 |                         | Zlib-ng 2.0.x  | Zlib-ng 2.1.x/2.2.x | Zlib-ng 2.3.x  |
 |-------------------------|----------------|---------------------|----------------|
 | C-Standard              | C99            | C11                 | C11            |
 | CMake                   | 3.5.1          | 3.12.0              | 3.12.0         |
-| GCC                     | 5.5.0          | 8.3                 | TBD            |
-| Clang                   | 6.0            | 9.0                 | TBD            |
-| MSVC                    | 2013           | 2019                | TBD            |
+| GCC                     | 5.5.0          | 8.3                 | 8.5            |
+| Clang                   | 6.0            | 9.0                 | 11.0           |
+| MSVC                    | 2013           | 2019                | 2022           |
 | Configure (bash/gmake)) | Full           | Reduced*            | Reduced*       |
 | NMake                   | Full           | Community**         | Via Cmake      |
 
-<sub>These are the minimum versions we plan to support throughout the version series</sub>
+<sub>These are the minimum versions that we plan to maintain support for throughout the version series</sub>
 
 - **Older versions** are not actively supported or tested.
-  <br>It is possible to build zlib-ng outside of these minimums, however support for doing so is limited, and  is not guaranteed to work later in the version series.
+  <br>It is possible to build zlib-ng outside of these minimums, however support for doing so is limited, and is not guaranteed to work later in the version series, although likely.
   <br>Community patches are accepted.
 
 - **Other compilers** are not actively supported or tested.
@@ -23,16 +28,16 @@
     
 - \** **NMake** buildsystems are no longer actively supported and tested.
 
-### Supported platforms
+### Recommended minimum platform versions
 |                 | Zlib-ng 2.0.x  | Zlib-ng 2.1.x/2.2.x | Zlib-ng 2.3.x  |
 |-----------------|----------------|---------------------|----------------|
-| Android         | 18             | 19                  | TBD            |
-| MacOS           | 10.9           | 10.13               | TBD            | 
-| RedHat EL       | 7.0            | 8.4                 | TBD            |
-| Ubuntu          | 12.04          | 16.04               | TBD            |
-| Windows         | 7              | 7                   | TBD            |
+| Android-API     | 18 (4.3)       | 19 (4.4)            | 27 (8.1)       |
+| MacOS           | 10.9           | 10.13               | 10.15          | 
+| RedHat EL       | 7.0            | 8.4                 | 8.10           |
+| Ubuntu          | 12.04          | 16.04               | 18.04          |
+| Windows         | 7              | 7                   | 10             |
 
-<sub>These are not all actively tested, and are meant like a guideline</sub>
+<sub>These are not actively tested, and are meant only as guidelines</sub>
 
 ## Versioning
 
