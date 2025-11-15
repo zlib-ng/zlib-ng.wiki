@@ -7,7 +7,7 @@ well, however our ability to actively support older versions is limited.
 |                         | Zlib-ng 2.0.x  | Zlib-ng 2.1.x/2.2.x | Zlib-ng 2.3.x  |
 |-------------------------|----------------|---------------------|----------------|
 | C-Standard              | C99            | C11                 | C11            |
-| CMake                   | 3.5.1          | 3.12.0              | 3.13.0         |
+| CMake                   | 3.5.1          | 3.12.0              | 3.14.0         |
 | GCC                     | 5.5.0          | 8.3                 | 8.5            |
 | Clang                   | 6.0            | 9.0                 | 11.0           |
 | MSVC                    | 2013           | 2019                | 2022           |
