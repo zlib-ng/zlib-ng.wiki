@@ -1,6 +1,9 @@
 ## Benchmarks
 8 May 2026 - Python - https://www.man.com/technology/faster-python
 ```
+Overall, zlib-ng compression is twice as fast as zlib at each level, or approximately 3 times as fast when comparing equivalent output size.
+zlib-ng decompresses about twice as fast as zlib at each level.
+CRC performance is orders of magnitude faster with zlib-ng.
 I hope this encourages Linux distributions (RHEL, Debian, Ubuntu) to switch to zlib-ng.
 ```
 
