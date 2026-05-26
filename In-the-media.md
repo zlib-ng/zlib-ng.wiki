@@ -1,4 +1,9 @@
 ## Benchmarks
+8 May 2026 - Python - https://www.man.com/technology/faster-python
+```
+I hope this encourages Linux distributions (RHEL, Debian, Ubuntu) to switch to zlib-ng.
+```
+
 3 Jun 2025 - Red Hat - https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/considerations_in_adopting_rhel_10/compilers-and-development-tools
 ```
 The zlib-ng library provides substantial performance improvements and, therefore, RHEL 10 replaces the traditional zlib implementation with zlib-ng.
