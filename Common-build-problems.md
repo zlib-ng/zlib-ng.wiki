@@ -58,3 +58,20 @@ export LDSHARED=lld
 `-fno-semantic-interposition` is useful to prevent some of the potential symbol collision problems. If zlib-ng in compat mode is loaded into a process, either statically or shared, it could collide with stock-zlib that is loaded by another library, for example openssl. Using `-fno-semantic-interposition` lets the compiler optimize zlib-ng code better, because it can assume that when we call a function that we also export, we will always run a zlib-ng function and not some random other one with the same definition.
 
 For another description of the problem see https://note.f5.pm/go-53614.html.
+
+## Relocation Error linking libz-ng.a into a shared object
+
+On x86-64 you may hit this when linking the static library into a shared object:
+
+```bash
+relocation R_X86_64_PC32 against symbol `zng_z_errmsg' can not be used when making a shared object; recompile with -fPIC
+```
+
+The static archive is built without `-fPIC` by default, and position-dependent code can't be placed inside a shared object on x86-64. Non-PIC is intentional: an archive linked into an executable doesn't need PIC and is marginally faster without it.
+
+Rebuild the static archive as position-independent:
+
+- CMake: `cmake -DBUILD_SHARED_LIBS=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON`…
+- configure: `CFLAGS="-fPIC" ./configure --static`
+
+`--static` and `BUILD_SHARED_LIBS=OFF` only choose which libraries get built; neither implies `-fPIC` on its own.
