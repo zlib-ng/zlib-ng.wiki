@@ -1,9 +1,18 @@
-## Dual-Linking Zlib-ng and Zlib
+## Dual-linking zlib-ng and zlib
 
 In order to link both zlib and zlib-ng in the same executable:
 
 * Define `ZLIB_CONST` in zlib
 * Compile without `ZLIB_COMPAT` in zlib-ng
+
+## Building a position-independent static library
+
+To embed zlib-ng's static archive into a shared object, build it with PIC:
+
+* CMake: `cmake -DBUILD_SHARED_LIBS=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON`...
+* configure: `CFLAGS="-fPIC" ./configure --static`
+
+The default static archive is non-PIC for performance.
 
 ## Building with Configure on Apple Silicon
 
